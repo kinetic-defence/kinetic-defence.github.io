@@ -14,4 +14,4 @@ GitHub Pages serves the root of `main`. A merged pull request is published.
 
 ## Licence
 
-Not chosen yet.
+[MIT](LICENSE).
