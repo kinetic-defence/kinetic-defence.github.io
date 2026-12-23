@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KINETIC Defence: open-source defence in depth</title>
+  <meta name="description" content="KINETIC Defence is an open-source reference architecture for defence in depth, in seven independent layers. First draft: nothing is built or tested yet.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#12303a">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="KINETIC Defence">
+  <meta property="og:description" content="An open-source reference architecture for defence in depth. Assume that each layer will fail, and make the next one independent of it.">
+  <meta property="og:url" content="https://kinetic-defence.github.io/">
+
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="band">
+    <div class="wrap bar">
+      <a class="brand" href="./"><img src="assets/mark.svg" alt="" width="36" height="36"><span>KINETIC Defence</span></a>
+      <nav aria-label="Main">
+        <a href="#layers">Layers</a>
+        <a href="#principles">Principles</a>
+        <a href="#status">Status</a>
+        <a href="#contribute">Contribute</a>
+        <a href="https://github.com/kinetic-defence">GitHub</a>
+      </nav>
+    </div>
+    <div class="wrap hero">
+      <h1>Assume each layer will fail</h1>
+      <p class="lede">KINETIC Defence is an open-source reference architecture for defence in depth. Seven layers, each designed to hold when another one does not.</p>
+      <p class="actions">
+        <a class="button primary" href="#layers">See the layers</a>
+        <a class="button" href="https://github.com/kinetic-defence">Go to GitHub</a>
+      </p>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <aside class="notice" role="note">
+        <strong>First draft.</strong> Every decision is proposed. Nothing is built or tested, so please do not rely on it to protect a real environment. <a href="#status">Where it stands</a>
+      </aside>
+    </div>
+
+    <section class="wrap" aria-labelledby="layers">
+      <h2 id="layers">The seven layers</h2>
+      <p class="intro">Each layer answers one question and enforces its own answer. The letters spell the name; they are not the order in which a request meets the layers.</p>
+      <ol class="layers">
+        <li><span class="letter" aria-hidden="true">K</span><span class="tag">Kernel</span><span class="body"><strong>Should this run, and behave like this?</strong> Refuse unsafe software before it starts, and stop harmful behaviour while it runs.</span></li>
+        <li><span class="letter" aria-hidden="true">I</span><span class="tag">Identity</span><span class="body"><strong>Which service is this, provably?</strong> Give each workload a short-lived identity, so that no static key or address grants access.</span></li>
+        <li><span class="letter" aria-hidden="true">N</span><span class="tag">Network</span><span class="body"><strong>May these two talk at all?</strong> Allow only listed connections, so that one compromised system cannot reach the rest.</span></li>
+        <li><span class="letter" aria-hidden="true">E</span><span class="tag">Edge</span><span class="body"><strong>Should this user or request get in?</strong> Expose as little as possible, and verify every user and request that enters.</span></li>
+        <li><span class="letter" aria-hidden="true">T</span><span class="tag">Telemetry</span><span class="body"><strong>What got through, and can we recover?</strong> Tell a person quickly when a layer fails, and make recovery possible.</span></li>
+        <li><span class="letter" aria-hidden="true">I</span><span class="tag">Intent</span><span class="body"><strong>Is the policy right, and still in place?</strong> Hold what should exist, change it only through tests and approval, and report any difference.</span></li>
+        <li><span class="letter" aria-hidden="true">C</span><span class="tag">Control</span><span class="body"><strong>May this service or user do this?</strong> Check every request between services, so that a valid identity can do only what it should.</span></li>
+      </ol>
+    </section>
+
+    <section class="alt" aria-labelledby="principles">
+      <div class="wrap">
+        <h2 id="principles">Principles</h2>
+        <div class="cards">
+          <article><h3>Decide and enforce apart</h3><p>Enforcement continues when the management plane is down.</p></article>
+          <article><h3>Identity, not location</h3><p>An address never grants access by itself.</p></article>
+          <article><h3>Default deny, in and out</h3><p>Every allowed flow is listed and has an owner.</p></article>
+          <article><h3>Independent layers</h3><p>One stolen credential must not open two layers.</p></article>
+          <article><h3>Policy is reviewed code</h3><p>It changes through tests and approval. An emergency change goes back to its source of truth.</p></article>
+          <article><h3>Open source</h3><p>A component under another licence needs its own recorded decision.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" aria-labelledby="status">
+      <h2 id="status">Where it stands</h2>
+      <div class="split">
+        <div>
+          <h3>Drafted</h3>
+          <ul>
+            <li>The seven layers, with requirements and a way to verify each one</li>
+            <li>The first architecture decisions, all proposed</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Not done yet</h3>
+          <ul>
+            <li>Publishing the architecture</li>
+            <li>Choosing a licence</li>
+            <li>Building or testing any layer</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" aria-labelledby="contribute">
+      <div class="wrap split">
+        <div>
+          <h2 id="contribute">Contribute</h2>
+          <p>Start with <a href="https://github.com/kinetic-defence/.github/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a>, and raise ideas and questions as <a href="https://github.com/kinetic-defence/.github/issues">issues</a>. Every commit is signed off under the <a href="https://developercertificate.org/">Developer Certificate of Origin</a>.</p>
+        </div>
+        <div>
+          <h2 id="security">Report a vulnerability</h2>
+          <p><a href="https://github.com/kinetic-defence/.github/security/advisories/new">Report it privately</a> on GitHub, never in a public issue. Response times are in <a href="https://github.com/kinetic-defence/.github/blob/main/SECURITY.md">SECURITY.md</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap"><p>KINETIC Defence. <a href="https://github.com/kinetic-defence/kinetic-defence.github.io">Source of this page</a>.</p></div>
+  </footer>
+</body>
+</html>
