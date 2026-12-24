@@ -1,12 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Seven stacked layers">
-  <rect width="64" height="64" rx="12" fill="#12303a"/>
-  <g fill="#5fd0c0">
-    <rect x="12" y="11" width="40" height="4" rx="2"/>
-    <rect x="12" y="17.5" width="40" height="4" rx="2"/>
-    <rect x="12" y="24" width="40" height="4" rx="2"/>
-    <rect x="12" y="30.5" width="40" height="4" rx="2" fill="#f2b84b"/>
-    <rect x="12" y="37" width="40" height="4" rx="2"/>
-    <rect x="12" y="43.5" width="40" height="4" rx="2"/>
-    <rect x="12" y="50" width="40" height="4" rx="2"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="kinetic-defence"><path fill="#F6F8FA" d="M136.08 25.09L175.03 125.92L212.46 61.88Z"/><path fill="#0D9488" d="M217.14 72.46L162.60 165.77L236.00 155.11Z"/><path fill="#F6F8FA" d="M230.65 165.36L123.69 180.90L177.79 231.64Z"/><path fill="#F6F8FA" d="M166.44 233.84L87.60 159.91L81.66 233.84Z"/><path fill="#F6F8FA" d="M72.86 226.34L81.51 118.61L20.00 160.06Z"/><path fill="#F6F8FA" d="M20.38 148.50L110.00 88.09L39.24 65.85Z"/><path fill="#F6F8FA" d="M48.51 58.94L151.62 91.35L124.89 22.16Z"/></svg>
