@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>KINETIC Defence: open-source defence in depth</title>
-  <meta name="description" content="KINETIC Defence is an open-source reference architecture for defence in depth, in seven independent layers. First draft: nothing is built or tested yet.">
+  <meta name="description" content="KINETIC Defence is an open-source reference architecture for defence in depth, in seven independent layers. First draft: a prototype is being built and tested.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#162436">
 
@@ -53,7 +53,7 @@
   <main id="main">
     <div class="wrap">
       <aside class="notice" role="note">
-        <strong>First draft.</strong> The first decisions are made, but nothing is built or tested, so please do not rely on it to protect a real environment. <a href="#status">Where it stands</a>
+        <strong>First draft.</strong> A prototype is being built and tested, but it cannot demonstrate the architecture yet, so please do not rely on it to protect a real environment. <a href="#status">Status and ambition</a>
       </aside>
     </div>
 
@@ -86,22 +86,11 @@
     </section>
 
     <section class="wrap" aria-labelledby="status">
-      <h2 id="status">Where it stands</h2>
-      <div class="split">
-        <div>
-          <h3>Drafted</h3>
-          <ul>
-            <li>The seven layers, with requirements and a way to verify each one</li>
-            <li>The first architecture decisions, all decided by the maintainer</li>
-            <li>The <a href="https://kinetic-defence.github.io/kinetic-defence-architecture/main/">architecture</a>, with its diagrams and decisions, and its public <a href="https://github.com/kinetic-defence/kinetic-defence-architecture">repository</a></li>
-          </ul>
-        </div>
-        <div>
-          <h3>Not done yet</h3>
-          <ul>
-            <li>Building or testing any layer</li>
-          </ul>
-        </div>
+      <h2 id="status">Status and ambition</h2>
+      <div class="cards">
+        <article><h3>Now: a prototype</h3><p>This reference architecture is being built and tested in a test lab. The design is a first draft, and you can read all of it: the <a href="https://kinetic-defence.github.io/kinetic-defence-architecture/main/">architecture</a>, with its diagrams and decisions, and its public <a href="https://github.com/kinetic-defence/kinetic-defence-architecture">repository</a>.</p></article>
+        <article><h3>Next: examples to try</h3><p>Once the prototype can demonstrate the architecture, tangible examples that people can try out will be released.</p></article>
+        <article><h3>Ambition: the missing glue code</h3><p>We reuse existing open-source projects. The ambition is also to build all the glue code for integrations between them that are not in place today.</p></article>
       </div>
     </section>
 
